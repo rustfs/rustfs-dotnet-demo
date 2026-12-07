@@ -4,7 +4,7 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageVersion Include="Aspire.Dashboard.Sdk.win-x64" Version="13.1.0" />
-    <PackageVersion Include="Aspire.Hosting.AppHost" Version="13.1.0" />
+    <PackageVersion Include="Aspire.Hosting.AppHost" Version="17.0.1" />
     <PackageVersion Include="Aspire.Hosting.Orchestration.win-x64" Version="13.1.0" />
     <PackageVersion Include="AWSSDK.S3" Version="4.0.17.2" />
     <PackageVersion Include="coverlet.collector" Version="6.0.4" />
